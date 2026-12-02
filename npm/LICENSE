@@ -1,0 +1,28 @@
+Copyright (c) 2026 TikTool. All rights reserved.
+
+1. The launcher script (bin/tiktools-studio.js and this package's files)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the launcher script and associated documentation files, to deal in them
+without restriction, including without limitation the rights to use, copy,
+modify, merge, publish, distribute, sublicense, and/or sell copies, and to
+permit persons to whom they are furnished to do so, subject to the following
+condition: the above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the launcher script.
+
+THE LAUNCHER SCRIPT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE LAUNCHER SCRIPT OR THE USE OR OTHER DEALINGS
+IN IT.
+
+2. TikTools Studio (the application the launcher downloads)
+
+TikTools Studio is proprietary software owned by TikTool and is not
+covered by the license in section 1. It is licensed, not sold, under the end
+user terms shown by its installer and published at
+https://tiktool.github.io/tiktools-studio/. You may not copy, modify,
+redistribute, reverse engineer, or resell TikTools Studio except as those
+terms allow.

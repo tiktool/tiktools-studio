@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>TikTools Studio - AI, Lights, Videos, Powers, FX for TikTok Live</title>
+  <meta name="description" content="TikTools Studio is a free desktop app for TikTok LIVE creators. Play powers and sound effects, switch cameras, run a Stream Deck and make AI videos, all on your stream.">
+  <link rel="canonical" href="https://tiktool.github.io/tiktools-studio/">
+  <meta name="theme-color" content="#0a0b0d">
+  <meta name="color-scheme" content="dark">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TikTools Studio">
+  <meta property="og:title" content="TikTools Studio - AI, Lights, Videos, Powers, FX for TikTok Live">
+  <meta property="og:description" content="A free desktop app that puts powers, sound effects, cameras and AI videos on your TikTok LIVE.">
+  <meta property="og:url" content="https://tiktool.github.io/tiktools-studio/">
+  <meta property="og:image" content="https://tiktool.github.io/tiktools-studio/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="TikTools Studio for TikTok LIVE">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="TikTools Studio - AI, Lights, Videos, Powers, FX for TikTok Live">
+  <meta name="twitter:description" content="A free desktop app that puts powers, sound effects, cameras and AI videos on your TikTok LIVE.">
+  <meta name="twitter:image" content="https://tiktool.github.io/tiktools-studio/og.jpg">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" as="image" href="assets/hero-poster.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <!-- Hero video: the src below is the only place to change it. Autoplay is muted and required for the full-screen loop. -->
+      <!-- [html-validate-disable-next no-autoplay] -->
+      <video class="hero-video" id="hero-video" src="assets/hero.mp4" poster="assets/hero-poster.jpg" width="1280" height="720" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>
+      <div class="hero-shade" aria-hidden="true"></div>
+
+      <button class="sound" id="sound" type="button" aria-pressed="false" aria-label="Turn sound on">
+        <svg class="ico-off" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m22 9-6 6M16 9l6 6"/></svg>
+        <svg class="ico-on" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg>
+        <span class="sound-label">Sound</span>
+      </button>
+
+      <div class="hero-in">
+        <p class="brand"><img src="favicon.svg" width="40" height="40" alt=""> TikTools Studio</p>
+        <h1 id="hero-title">AI, lights, videos, powers and FX for your TikTok LIVE</h1>
+
+        <div class="dl" id="download">
+          <a class="btn btn-main" id="dl-win" href="https://github.com/tiktool/tiktools-studio/releases/latest/download/TikTools-Studio-Setup.exe">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10 4.5v7H3zM11 4.4 21 3v8.5H11zM3 12.5h7v7l-7-1zM11 12.5h10V21l-10-1.4z"/></svg>
+            <span>Download for Windows</span>
+          </a>
+          <a class="btn btn-main" id="dl-mac" href="https://github.com/tiktool/tiktools-studio/releases/latest/download/TikTools-Studio.dmg" hidden>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></svg>
+            <span>Download for Mac</span>
+          </a>
+          <button class="btn btn-ghost" id="tut-open" type="button">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            <span>Watch the tutorial</span>
+          </button>
+          <a class="alt-link" id="dl-mac-small" href="https://github.com/tiktool/tiktools-studio/releases/latest/download/TikTools-Studio.dmg">Or download for Mac</a>
+          <a class="alt-link" id="dl-win-small" href="https://github.com/tiktool/tiktools-studio/releases/latest/download/TikTools-Studio-Setup.exe" hidden>Or download for Windows</a>
+          <p class="dl-note">Free to download. Sign in with your <a href="https://tik.tools">tik.tools</a> account.</p>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#features" aria-label="See what it does">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+      </a>
+    </section>
+
+    <div class="features" id="features">
+
+      <section class="feat" aria-labelledby="f-cams">
+        <div class="feat-head"><svg class="f-ico" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="13" height="12" rx="2"/><path d="m15 10 7-4v12l-7-4z"/></svg><h2 id="f-cams">Cameras</h2></div>
+        <p>Any camera. Or scan the code and your phone joins.</p>
+        <img class="shot" src="assets/shots/cameras.webp" width="880" height="520" alt="Camera setup screen with a code to scan with your phone" loading="lazy" decoding="async">
+      </section>
+      <section class="feat" aria-labelledby="f-ai">
+        <div class="feat-head"><svg class="f-ico" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg><h2 id="f-ai">AI powers</h2></div>
+        <p>Pick a power, say what you want. AI makes it.</p>
+        <video class="shot shot--tall lazy-video" src="assets/powers.mp4" poster="assets/powers-poster.jpg" width="540" height="960" muted loop playsinline preload="none" aria-hidden="true"></video>
+      </section>
+      <section class="feat" aria-labelledby="f-powers">
+        <div class="feat-head"><svg class="f-ico" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><h2 id="f-powers">Powers</h2></div>
+        <p>Fire X2, Gloves and more right on your LIVE.</p>
+        <img class="shot" src="assets/shots/powers.webp" width="1260" height="820" alt="Powers screen with a power playing" loading="lazy" decoding="async">
+      </section>
+      <section class="feat" aria-labelledby="f-library">
+        <div class="feat-head"><svg class="f-ico" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><h2 id="f-library">Library</h2></div>
+        <p>Every video you make, ready to play.</p>
+        <img class="shot" src="assets/shots/library.webp" width="645" height="778" alt="Library screen with your videos" loading="lazy" decoding="async">
+      </section>
+      <section class="feat" aria-labelledby="f-monitor">
+        <div class="feat-head"><svg class="f-ico" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><h2 id="f-monitor">Monitor</h2></div>
+        <p>See your whole LIVE at a glance.</p>
+        <img class="shot" src="assets/shots/monitor.webp" width="1275" height="1080" alt="Monitor screen" loading="lazy" decoding="async">
+      </section>
+      <section class="feat" aria-labelledby="f-events">
+        <div class="feat-head"><svg class="f-ico" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><h2 id="f-events">Live events</h2></div>
+        <p>Every gift, follow and like as it happens.</p>
+        <img class="shot" src="assets/shots/events.webp" width="1275" height="1080" alt="Live events screen" loading="lazy" decoding="async">
+      </section>
+      <section class="feat" aria-labelledby="f-soundfx">
+        <div class="feat-head"><svg class="f-ico" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg><h2 id="f-soundfx">Sound FX</h2></div>
+        <p>Air horns, sirens and more, one tap away.</p>
+        <img class="shot" src="assets/shots/soundfx.webp" width="1275" height="718" alt="Sound FX screen" loading="lazy" decoding="async">
+      </section>
+      <section class="feat" aria-labelledby="f-gifters">
+        <div class="feat-head"><svg class="f-ico" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="13" rx="1"/><path d="M12 8v13M3 12h18M12 8S10 3 7.5 4.5 9 8 12 8zM12 8s2-5 4.5-3.5S15 8 12 8z"/></svg><h2 id="f-gifters">AI for gifters</h2></div>
+        <p>Tap a gifter. Make them a video.</p>
+        <img class="shot" src="assets/shots/gifters.webp" width="1270" height="1080" alt="Create screen with a photo and a scene to make" loading="lazy" decoding="async">
+      </section>
+      <section class="feat" aria-labelledby="f-deck">
+        <div class="feat-head"><svg class="f-ico" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M6 9h2v2H6zM11 9h2v2h-2zM16 9h2v2h-2zM6 13h2v2H6zM11 13h2v2h-2zM16 13h2v2h-2z"/></svg><h2 id="f-deck">Stream Deck</h2></div>
+        <p>Put anything on a key. Tap to play.</p>
+        <img class="shot" src="assets/shots/deck.webp" width="891" height="845" alt="Stream Deck screen" loading="lazy" decoding="async">
+      </section>
+      <section class="feat" aria-labelledby="f-ducking">
+        <div class="feat-head"><svg class="f-ico" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17c4 0 5-10 9-10s5 10 9 10"/><path d="M3 21h18"/></svg><h2 id="f-ducking">Auto ducking</h2></div>
+        <p>Talk and the music gets quiet by itself.</p>
+        <img class="shot" src="assets/shots/ducking.webp" width="1200" height="620" alt="Sound screen with the auto ducking buttons" loading="lazy" decoding="async">
+      </section>
+      <section class="feat" aria-labelledby="f-mixer">
+        <div class="feat-head"><svg class="f-ico" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v18M12 3v18M18 3v18"/><rect x="4" y="13" width="4" height="3" rx="1"/><rect x="10" y="6" width="4" height="3" rx="1"/><rect x="16" y="11" width="4" height="3" rx="1"/></svg><h2 id="f-mixer">Sound mixer</h2></div>
+        <p>Mic, music and effects, each on its own slider.</p>
+        <img class="shot" src="assets/shots/mixer.webp" width="1290" height="1080" alt="Sound mixer screen" loading="lazy" decoding="async">
+      </section>
+      <section class="feat" aria-labelledby="f-help">
+        <div class="feat-head"><svg class="f-ico" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.5 7.2L4 21l1.8-5.5A8 8 0 1 1 21 12z"/></svg><h2 id="f-help">Live help</h2></div>
+        <p>Stuck? Ask us right inside the app.</p>
+        <div class="help-mock" aria-hidden="true">
+          <div class="help-top"><span>Help</span><span class="help-x">x</span></div>
+          <p class="help-lead">Ask us anything. We answer here.</p>
+          <div class="help-msg help-msg--me">How do I add my phone as a camera?</div>
+          <div class="help-msg">Open Setup and scan the code with your phone.</div>
+          <div class="help-input"><span>Write a message</span><span class="help-send"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg></span></div>
+        </div>
+      </section>
+
+    </div>
+
+    <dialog class="tut" id="tutorial" aria-label="Tutorial">
+      <!-- Tutorial video: data-src below is the only place to change it. -->
+      <video class="tut-video" id="tut-video" data-src="assets/hero.mp4" width="1280" height="720" controls playsinline preload="none"></video>
+      <button class="tut-close" id="tut-close" type="button" aria-label="Close tutorial">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </dialog>
+
+    <section class="last" aria-labelledby="last-title">
+      <h2 id="last-title">Ready for your next LIVE?</h2>
+      <a class="btn btn-main" href="#download">Get TikTools Studio</a>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p class="foot-brand"><img src="favicon.svg" width="28" height="28" alt="" loading="lazy"> TikTools Studio</p>
+    <nav class="foot-links" aria-label="More">
+      <a href="https://tik.tools">tik.tools</a>
+      <a href="https://github.com/tiktool/tiktools-studio/blob/main/LICENSE.md">License</a>
+      <a href="https://github.com/tiktool/tiktools-studio/releases/latest">All downloads</a>
+    </nav>
+    <p class="foot-npx">Install from the terminal: <code>npx tiktools-studio</code></p>
+    <p class="foot-copy">Copyright 2026 TikTool. All rights reserved. TikTok is a trademark of its owner. TikTools Studio is not made by TikTok.</p>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

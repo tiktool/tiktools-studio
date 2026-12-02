@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="57.66" height="57.66"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="57.66" height="57.66"><svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 57.66 57.66">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-2 {
+        fill: url(#linear-gradient);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="45.19" y1="45.34" x2="39.66" y2="39.57" gradientUnits="userSpaceOnUse">
+      <stop offset=".1" stop-color="#ef4443"></stop>
+      <stop offset=".98" stop-color="#902e28"></stop>
+    </linearGradient>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <rect x="0" y="0" width="57.66" height="57.66" rx="28.83" ry="28.83"></rect>
+    <path class="cls-2" d="M45.49,37.69l10.02-9.76v.95c0,14.71-11.92,26.63-26.63,26.63h-.95l17.55-17.82Z"></path>
+    <path class="cls-1" d="M45.53,23.66c0,.96-.78,1.74-1.74,1.74h-7.9c-.96,0-1.74.78-1.74,1.74v14.1c0,.3-.12.58-.33.79l-5.28,5.28c-.19.19-.44.29-.71.29h-2.5c-.96,0-1.74-.78-1.74-1.74v-18.73c0-.96-.78-1.74-1.74-1.74h-7.89c-.96,0-1.74-.78-1.74-1.74v-7.62c0-.96.78-1.74,1.74-1.74h29.83c.96,0,1.74.78,1.74,1.74v7.62Z"></path>
+  </g>
+</svg></svg><style>@media (prefers-color-scheme: light) { :root { filter: none; } }
+@media (prefers-color-scheme: dark) { :root { filter: none; } }
+</style></svg>
