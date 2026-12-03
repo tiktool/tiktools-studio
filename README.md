@@ -4,9 +4,9 @@ AI, lights, videos, powers and sound FX for your TikTok LIVE, in one desktop app
 
 ## Download
 
-**[Download for Windows](https://github.com/tiktool/tiktools-studio/releases/latest/download/TikTools-Studio-Setup.exe)**
+**[Download for Windows](https://tik.tools/studio/download/windows)**
 
-**[Download for Mac](https://github.com/tiktool/tiktools-studio/releases/latest/download/TikTools-Studio.dmg)**
+**[Download for Mac](https://tik.tools/studio/download/mac)**
 
 Free to download. Sign in with your [tik.tools](https://tik.tools) account.
 
@@ -36,12 +36,6 @@ Set up Studio and go LIVE in under two minutes.
 - **Live help**: ask us right inside the app.
 
 See it in action: https://tiktool.github.io/tiktools-studio/
-
-## Install from the terminal
-
-```
-npx tiktools-studio
-```
 
 ## Good to know
 
